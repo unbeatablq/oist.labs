@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files"><UniqueIdentifier>{E3FBBAFA-1E78-488A-A1AF-CF22545EB5EE}</UniqueIdentifier></Filter>
+    <Filter Include="Header Files"><UniqueIdentifier>{4F208CF0-0D1B-4DDA-A71D-21C84EB025C4}</UniqueIdentifier></Filter>
+    <Filter Include="Resource Files"><UniqueIdentifier>{FEFCF833-4C00-4A65-8338-75B5250D2BCE}</UniqueIdentifier></Filter>
+  </ItemGroup>
+  <ItemGroup><ClCompile Include="UnitTests.lr6v8.cpp"><Filter>Source Files</Filter></ClCompile></ItemGroup>
+  <ItemGroup><ClCompile Include="pch.cpp"><Filter>Source Files</Filter></ClCompile></ItemGroup>
+  <ItemGroup><ClCompile Include="..\lr6v8\lr6v8.cpp"><Filter>Source Files</Filter></ClCompile></ItemGroup>
+  <ItemGroup><ClInclude Include="pch.h"><Filter>Header Files</Filter></ClInclude></ItemGroup>
+  <ItemGroup><ClInclude Include="..\lr6v8\lr6v8.h"><Filter>Header Files</Filter></ClInclude></ItemGroup>
+</Project>

@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <BuildType Name="Debug" />
+    <BuildType Name="Release" />
+    <Platform Name="x86" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="lr6v8.vcxproj" Id="7362E632-B8A9-4A2A-BBD4-9857375C08F1" />
+  <Project Path="../UnitTests.lr6v8/UnitTests.lr6v8.vcxproj" Id="88C23C33-6A73-41FC-8828-376121838BC7" />
+</Solution>

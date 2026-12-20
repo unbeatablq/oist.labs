@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files"><UniqueIdentifier>{DCCC4A51-1542-4959-8A55-8C776CA558DC}</UniqueIdentifier></Filter>
+    <Filter Include="Header Files"><UniqueIdentifier>{B92CACEA-F09B-4214-A52D-8B64BB6CAD52}</UniqueIdentifier></Filter>
+    <Filter Include="Resource Files"><UniqueIdentifier>{01ABD5E9-3899-4CF2-A509-7D43EB52CFDB}</UniqueIdentifier></Filter>
+  </ItemGroup>
+  <ItemGroup><ClCompile Include="lr6v8.cpp"><Filter>Source Files</Filter></ClCompile></ItemGroup>
+  <ItemGroup><ClInclude Include="lr6v8.h"><Filter>Header Files</Filter></ClInclude></ItemGroup>
+</Project>
